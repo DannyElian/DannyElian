@@ -26,11 +26,13 @@ Python · Odoo · PostgreSQL · XML · QWeb · JavaScript · Git
 
 ## Proyectos públicos
 
-**[CLIPS](https://github.com/DannyElian/clips-app)** — app de escritorio que convierte un vídeo o un enlace en clips verticales para TikTok y Reels. Highlights, subtítulos, títulos y descripción, en este equipo.
+### [CLIPS](https://github.com/DannyElian/clips-app)
 
-- Código: [github.com/DannyElian/clips-app](https://github.com/DannyElian/clips-app)
-- Zip: [CLIPS 1.0](https://github.com/DannyElian/clips-app/releases/tag/v1.0.0)
-- Sitio: [dannyelian.github.io/clips-app](https://dannyelian.github.io/clips-app/)
+App de escritorio para pasar de un vídeo largo a piezas verticales. Acepta un archivo o un enlace, detecta la cámara, elige los momentos o exporta el vídeo completo, y prepara subtítulos, frase y descripción en el propio equipo.
+
+Node.js · ffmpeg · PostgreSQL · Python
+
+[Repositorio](https://github.com/DannyElian/clips-app) · [Sitio](https://dannyelian.github.io/clips-app/) · [Zip](https://github.com/DannyElian/clips-app/releases/tag/v1.0.0)
 
 ## Contacto
 
